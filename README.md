@@ -5,7 +5,7 @@ Run LLM-written Python under real resource limits, with a static filter that doe
 [![CI](https://github.com/ayesha-akram-dev/code-sandbox/actions/workflows/ci.yml/badge.svg)](https://github.com/ayesha-akram-dev/code-sandbox/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
-![Tests](https://img.shields.io/badge/tests-124-brightgreen)
+![Tests](https://img.shields.io/badge/tests-129-brightgreen)
 ![Dependencies](https://img.shields.io/badge/dependencies-none-lightgrey)
 
 An agent that writes code needs somewhere to run it. Most libraries for this are named `sandbox` and are an AST filter, which is a filter. This one is two layers that are honest about which job each does — and the benchmark defeats its own filter, on purpose, so the limits are in the output rather than in a footnote.
@@ -193,7 +193,7 @@ It is not access control. The child can read what the user running it can read, 
 
 ## Tests
 
-124 tests on Python 3.10 through 3.13, with the POSIX-only ones skipped where `setrlimit` does not exist. Both benchmarks run in CI, so the tables above are regenerated on every commit.
+129 tests on Python 3.10 through 3.13, with the five POSIX-only ones skipped where `setrlimit` does not exist. Both benchmarks run in CI, so the tables above are regenerated on every commit.
 
 ```bash
 pytest -q
